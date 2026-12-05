@@ -63,6 +63,8 @@ export function StakynShell({ children }: { children: ReactNode }) {
           <Link to="/shop" className="hover:text-white">Print shop</Link>
           <Link to="/" className="hover:text-white">Prateek Patel, Salesforce developer</Link>
           <Link to="/batpod" className="hover:text-white">BatPod rides</Link>
+          <a href="/privacy" className="hover:text-white">Privacy</a>
+          <a href="/terms" className="hover:text-white">Terms</a>
         </div>
       </footer>
     </div>

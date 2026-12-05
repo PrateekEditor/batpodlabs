@@ -61,7 +61,11 @@ export function ContactSection() {
         </div>
       </div>
       <div className="mx-auto w-full max-w-6xl px-6 pb-8 text-xs text-muted sm:px-10">
-        © {YEAR} Prateek Patel — BatpodLabs
+        © {YEAR} Prateek Patel — Stakyn Labs
+        <span className="mx-2">·</span>
+        <a href="/privacy" className="underline-offset-2 hover:text-amber-text hover:underline">Privacy</a>
+        <span className="mx-2">·</span>
+        <a href="/terms" className="underline-offset-2 hover:text-amber-text hover:underline">Terms</a>
         {/* TODO: temporary link so the 404 page can be tested — remove later */}
         <span className="mx-2">·</span>
         <Link to="/404" className="underline-offset-2 hover:text-amber-text hover:underline">

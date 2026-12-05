@@ -2,10 +2,28 @@
   "redirects": [
     {
       "source": "/:path(.*)",
-      "has": [{ "type": "host", "value": "batpodlabs.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "batpodlabs.vercel.app"
+        }
+      ],
       "destination": "https://stakynlabs.vercel.app/:path",
       "permanent": true
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
